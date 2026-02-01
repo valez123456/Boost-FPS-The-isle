@@ -1,0 +1,1 @@
+-16bpp -high -w 640 -h 480 r_rootlod 2 mat_picmip 2 mat_reducefillrate 1 r_waterforceexpensive 0 r_waterforcereflectentitie 0 r_shadowrendertotexture 0 mat_colorcorrection 0  mat_forceaniso 2 mat_hdr_level 0 r_swapInterval 0 vt_maxPPF 8 vt_pageImageSizeUnique
